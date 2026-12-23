@@ -23,6 +23,5 @@
 
 - Backend Development
 - Cybersecurity
-- Robotics
-- Operational Systems
+- AppSec
 ---
